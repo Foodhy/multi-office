@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Builds
+dist/
+*.tsbuildinfo
+
+# Runtime
+.run/
+*.log
+
+# Datos de usuario (archivos .mox guardados localmente)
+apps/server/data/*.mox
+
+# Vite
+**/.vite/
+.vite/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
