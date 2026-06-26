@@ -1,5 +1,7 @@
 # Multi-Office
 
+![Multi-Office — Word, Excel y PowerPoint en una sola app web](./assets/hero.png)
+
 Word + Excel + PowerPoint en una sola app. Un único formato de archivo `.mox` que se abre y
 edita en cualquiera de las 3 vistas: **Documento**, **Hoja de cálculo** y **Slides**.
 
